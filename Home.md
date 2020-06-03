@@ -1,1 +1,1 @@
-![](https://4.downloader.disk.yandex.ru/preview/e7b08b118eaeae51e9f73cc2b6c203f6db950fe09dcd3c882fe80981169326cf/inf/DyQ-MOIp7Ku_KmGSMXHMUclNkEioeCLeqTGdkpKjmOoopV10UiwRM_Je4jTVKkx7grcH5vaUQllYI8KC2-38wA%3D%3D?uid=12257578&filename=%D0%B4%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%B0.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=12257578&tknv=v2&size=1903x888)
+![картинка](https://ibb.co/5W0tXYL)
