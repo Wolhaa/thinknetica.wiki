@@ -1,1 +1,1 @@
-![картинка](https://ibb.co/5W0tXYL)
+![](https://camo.githubusercontent.com/53330f82aab301371f397ee666f09e36f4773515/68747470733a2f2f692e696d6775722e636f6d2f4f3663346b63652e6a7067)
